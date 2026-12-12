@@ -1,0 +1,8 @@
+scikit-learn
+pypdf
+python-docx
+requests
+sentence-transformers
+pymupdf
+pytesseract
+pillow
